@@ -1,0 +1,35 @@
+{% extends "base.html" %}
+
+{% block title %}Projects — Temuulen Bat{% endblock %}
+
+{% block content %}
+<section class="container page-head">
+  <p class="eyebrow">Work</p>
+  <h1>Projects</h1>
+  <p class="lead">A small selection of design and development work, 2023 — 2026.</p>
+</section>
+
+<section class="container section">
+  <form class="search-bar" method="get" role="search">
+    <input type="search" name="q" value="{{ query }}" placeholder="Search projects…" aria-label="Search projects">
+    <select name="category" aria-label="Filter by category">
+      <option value="">All categories</option>
+      {% for category in categories %}
+        <option value="{{ category.slug }}"{% if category.slug == active_category %} selected{% endif %}>{{ category.name }}</option>
+      {% endfor %}
+    </select>
+    <button class="btn btn-ink" type="submit">Search</button>
+    {% if query or active_category %}
+      <a class="clear-link" href="{% url 'core:projects' %}">Clear</a>
+    {% endif %}
+  </form>
+
+  <div class="project-grid grid-2">
+    {% for project in projects %}
+      {% include "core/_project_card.html" %}
+    {% empty %}
+      <p class="empty-state">No projects match that search.</p>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

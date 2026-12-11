@@ -1,0 +1,27 @@
+{% extends "base.html" %}
+
+{% block title %}{% if object %}Edit post{% else %}New post{% endif %} — Temuulen Bat{% endblock %}
+
+{% block content %}
+<section class="container form-page">
+  <p class="eyebrow">Writing</p>
+  <h1>{% if object %}Edit post{% else %}New post{% endif %}</h1>
+
+  <form method="post" enctype="multipart/form-data" class="form-card" novalidate>
+    {% csrf_token %}
+    {{ form.non_field_errors }}
+    {% for field in form %}
+      <div class="field">
+        <label for="{{ field.id_for_label }}">{{ field.label }}</label>
+        {{ field }}
+        {{ field.errors }}
+        {% if field.help_text %}<p class="help-text">{{ field.help_text }}</p>{% endif %}
+      </div>
+    {% endfor %}
+    <div class="form-actions">
+      <button class="btn btn-ink" type="submit">Save post</button>
+      <a class="clear-link" href="{% url 'core:writing' %}">Cancel</a>
+    </div>
+  </form>
+</section>
+{% endblock %}

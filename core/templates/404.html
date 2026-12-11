@@ -1,0 +1,12 @@
+{% extends "base.html" %}
+
+{% block title %}Page not found — Temuulen Bat{% endblock %}
+
+{% block content %}
+<section class="container not-found">
+  <p class="eyebrow">404</p>
+  <h1>This page doesn't exist.</h1>
+  <p class="lead">The link may be old, or the page may have moved.</p>
+  <a class="btn btn-ink" href="{% url 'core:home' %}">Back home</a>
+</section>
+{% endblock %}

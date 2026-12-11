@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+
+{% block title %}Delete post — Temuulen Bat{% endblock %}
+
+{% block content %}
+<section class="container form-page">
+  <div class="form-card delete-card">
+    <p class="eyebrow">Delete</p>
+    <h1>Delete “{{ object.title }}”?</h1>
+    <p class="muted">This action cannot be undone.</p>
+    <form method="post">
+      {% csrf_token %}
+      <div class="form-actions">
+        <button class="btn btn-ink" type="submit">Delete post</button>
+        <a class="clear-link" href="{% url 'core:post_detail' object.slug %}">Cancel</a>
+      </div>
+    </form>
+  </div>
+</section>
+{% endblock %}

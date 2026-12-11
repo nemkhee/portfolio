@@ -1,0 +1,58 @@
+{% extends "base.html" %}
+
+{% block title %}Contact — Temuulen Bat{% endblock %}
+
+{% block content %}
+<section class="container page-head">
+  <p class="eyebrow">Contact</p>
+  <h1>Let's make something<br>useful.</h1>
+  <p class="lead">Have a project, a role or a small idea? I'd like to hear about it.</p>
+</section>
+
+<section class="container contact-grid">
+  <div class="contact-info">
+    <div class="contact-block">
+      <h2>Email</h2>
+      <a class="email" href="mailto:hello@temuulen.dev">hello@temuulen.dev</a>
+    </div>
+    <div class="contact-block">
+      <h2>Location</h2>
+      <p class="muted">Ulaanbaatar, Mongolia (UTC+8)</p>
+    </div>
+    <div class="contact-block">
+      <h2>Elsewhere</h2>
+      <ul class="social-list">
+        <li><a href="https://www.linkedin.com/" rel="noopener">LinkedIn ↗</a></li>
+        <li><a href="https://github.com/" rel="noopener">GitHub ↗</a></li>
+        <li><a href="https://instagram.com/" rel="noopener">Instagram ↗</a></li>
+      </ul>
+    </div>
+    <p class="small muted">Usually replies within two working days.</p>
+  </div>
+
+  <div class="form-card">
+    <form method="post" novalidate>
+      {% csrf_token %}
+      <div class="field">
+        <label for="{{ form.name.id_for_label }}">Name</label>
+        {{ form.name }}
+        {{ form.name.errors }}
+      </div>
+      <div class="field">
+        <label for="{{ form.email.id_for_label }}">Email</label>
+        {{ form.email }}
+        {{ form.email.errors }}
+      </div>
+      <div class="field">
+        <label for="{{ form.message.id_for_label }}">Message</label>
+        {{ form.message }}
+        {{ form.message.errors }}
+      </div>
+      <div class="form-actions">
+        <button class="btn btn-ink" type="submit">Send message</button>
+        <span class="small muted">No spam. Ever.</span>
+      </div>
+    </form>
+  </div>
+</section>
+{% endblock %}

@@ -1,0 +1,34 @@
+{% extends "base.html" %}
+
+{% block title %}{{ post.title }} — Temuulen Bat{% endblock %}
+{% block description %}{{ post.excerpt|default:post.body|truncatewords:25 }}{% endblock %}
+
+{% block content %}
+<article class="container post-detail">
+  <p class="eyebrow">{{ post.tag }} · {{ post.published_at|date:"M d, Y" }}</p>
+  <h1>{{ post.title }}</h1>
+  <p class="lead">{{ post.excerpt|default:post.body|truncatewords:30 }}</p>
+
+  {% if post.cover %}
+    <img class="post-cover" src="{{ post.cover.url }}" alt="{{ post.title }}">
+  {% endif %}
+
+  <div class="prose">
+    {{ post.body|linebreaks }}
+  </div>
+
+  {% if post.project %}
+    <p class="project-link">Part of <a href="{% url 'core:project_detail' post.project.slug %}">{{ post.project.title }}</a></p>
+  {% endif %}
+
+  <div class="post-actions">
+    <a href="{% url 'core:writing' %}">← All writing</a>
+    {% if user.is_authenticated %}
+      <div class="actions-inline">
+        <a class="btn btn-line btn-sm" href="{% url 'core:post_update' post.pk %}">Edit</a>
+        <a class="btn btn-line btn-sm" href="{% url 'core:post_delete' post.pk %}">Delete</a>
+      </div>
+    {% endif %}
+  </div>
+</article>
+{% endblock %}

@@ -1,0 +1,425 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="4720" height="2500" viewBox="0 0 4720 2500" font-family="Inter, Helvetica, Arial, sans-serif">
+  <defs>
+    <style>
+      .bg{fill:#f4f1e8}.ink{fill:#141414}.muted{fill:#706b62}.line{stroke:#d8d2c5}
+      .card{fill:#fffdf7}.accent{fill:#2447ff}.white{fill:#ffffff}
+      .eyebrow{font-size:13px;font-weight:600;letter-spacing:2px}
+      .h1{font-size:64px;font-weight:600;letter-spacing:-2.5px}
+      .h2{font-size:22px;font-weight:600;letter-spacing:-0.4px}
+      .body{font-size:16px;line-height:1.5}
+      .small{font-size:14px}
+      .tiny{font-size:12px}
+      .nav{font-size:15px;font-weight:500}
+      .btn{font-size:15px;font-weight:600}
+    </style>
+  </defs>
+
+  <rect width="4720" height="2500" fill="#e9e5dc"/>
+  <text x="100" y="72" font-size="34" font-weight="600" fill="#141414" letter-spacing="-1">Portfolio template — Figma design board</text>
+  <text x="100" y="108" font-size="16" fill="#706b62">6 desktop pages · 1440 × 1100 frames · responsive layout · imported as editable vectors</text>
+  <text x="4620" y="80" font-size="14" fill="#706b62" text-anchor="end">DESIGN SYSTEM: Inter / #F4F1E8 / #141414 / #2447FF</text>
+
+  <!-- ============================== 01 HOME ============================== -->
+  <text x="100" y="142" font-size="14" font-weight="600" fill="#706b62" letter-spacing="1.5">01 / HOME</text>
+  <g transform="translate(100 160)">
+    <rect width="1440" height="1100" rx="6" class="bg"/>
+    <text x="120" y="49" font-size="24" font-weight="700" letter-spacing="-0.5" class="ink">TB<tspan class="accent">.</tspan></text>
+    <g class="nav">
+      <text x="985" y="49" class="ink">Work</text>
+      <text x="1065" y="49" class="muted">About</text>
+      <text x="1155" y="49" class="muted">Writing</text>
+      <text x="1245" y="49" class="muted">Contact</text>
+      <text x="1320" y="49" class="accent">↗</text>
+    </g>
+    <line x1="0" y1="80" x2="1440" y2="80" class="line"/>
+
+    <text x="120" y="155" class="eyebrow muted">PRODUCT DESIGNER &amp; FRONTEND DEVELOPER</text>
+    <g class="h1 ink">
+      <text x="120" y="238">I design quiet,</text>
+      <text x="120" y="310">useful interfaces.</text>
+    </g>
+    <g class="body muted">
+      <text x="120" y="362">I'm Temuulen, a designer and frontend developer in Ulaanbaatar.</text>
+      <text x="120" y="390">I build simple, accessible products from first sketch to shipped code.</text>
+    </g>
+    <g>
+      <rect x="120" y="434" width="184" height="52" rx="26" fill="#141414"/>
+      <text x="212" y="466" text-anchor="middle" class="btn white">View projects ↗</text>
+      <rect x="320" y="434" width="136" height="52" rx="26" fill="none" stroke="#141414"/>
+      <text x="388" y="466" text-anchor="middle" class="btn ink">About me</text>
+    </g>
+
+    <g>
+      <rect x="930" y="128" width="390" height="424" rx="18" class="card" stroke="#d8d2c5"/>
+      <rect x="956" y="154" width="338" height="248" rx="12" fill="#1c1c1c"/>
+      <text x="1125" y="304" text-anchor="middle" font-size="94" font-weight="600" fill="#f4f1e8" letter-spacing="-4">TB</text>
+      <circle cx="980" cy="444" r="6" class="accent"/>
+      <text x="998" y="449" font-size="16" font-weight="500" class="ink">Available for projects</text>
+      <text x="956" y="494" class="small muted">Design · Frontend · 6 years</text>
+      <text x="956" y="522" class="small muted">Ulaanbaatar, Mongolia</text>
+    </g>
+
+    <text x="120" y="630" class="eyebrow muted">SELECTED WORK</text>
+    <text x="1320" y="630" text-anchor="end" class="small ink">All projects →</text>
+
+    <g>
+      <rect x="120" y="668" width="380" height="316" rx="14" class="card" stroke="#d8d2c5"/>
+      <rect x="120" y="668" width="380" height="160" rx="14" fill="#b9c6ff"/>
+      <rect x="120" y="814" width="380" height="14" fill="#fffdf7"/>
+      <text x="140" y="704" class="tiny ink">01</text>
+      <text x="310" y="770" text-anchor="middle" font-size="34" font-weight="600" fill="#1c2f8a" letter-spacing="-1">Northline</text>
+      <text x="144" y="858" class="tiny muted">2026 · WEB APP</text>
+      <text x="144" y="890" font-size="22" font-weight="600" class="ink">Northline</text>
+      <text x="144" y="918" class="small muted">A calmer way to plan field work.</text>
+      <g class="tiny muted">
+        <rect x="144" y="938" width="66" height="24" rx="12" fill="none" stroke="#d8d2c5"/><text x="177" y="954" text-anchor="middle">Django</text>
+        <rect x="218" y="938" width="46" height="24" rx="12" fill="none" stroke="#d8d2c5"/><text x="241" y="954" text-anchor="middle">CSS</text>
+      </g>
+    </g>
+    <g>
+      <rect x="530" y="668" width="380" height="316" rx="14" class="card" stroke="#d8d2c5"/>
+      <rect x="530" y="668" width="380" height="160" rx="14" fill="#d9ef9a"/>
+      <rect x="530" y="814" width="380" height="14" fill="#fffdf7"/>
+      <text x="550" y="704" class="tiny ink">02</text>
+      <text x="720" y="770" text-anchor="middle" font-size="34" font-weight="600" fill="#354616" letter-spacing="-1">Fieldnote</text>
+      <text x="554" y="858" class="tiny muted">2025 · PRODUCT</text>
+      <text x="554" y="890" font-size="22" font-weight="600" class="ink">Fieldnote</text>
+      <text x="554" y="918" class="small muted">Notes that stay out of the way.</text>
+      <g class="tiny muted">
+        <rect x="554" y="938" width="66" height="24" rx="12" fill="none" stroke="#d8d2c5"/><text x="587" y="954" text-anchor="middle">Figma</text>
+        <rect x="628" y="938" width="46" height="24" rx="12" fill="none" stroke="#d8d2c5"/><text x="651" y="954" text-anchor="middle">HTML</text>
+      </g>
+    </g>
+    <g>
+      <rect x="940" y="668" width="380" height="316" rx="14" class="card" stroke="#d8d2c5"/>
+      <rect x="940" y="668" width="380" height="160" rx="14" fill="#ffc5a8"/>
+      <rect x="940" y="814" width="380" height="14" fill="#fffdf7"/>
+      <text x="960" y="704" class="tiny ink">03</text>
+      <text x="1130" y="770" text-anchor="middle" font-size="34" font-weight="600" fill="#7d321c" letter-spacing="-1">Kindred</text>
+      <text x="964" y="858" class="tiny muted">2025 · BRAND</text>
+      <text x="964" y="890" font-size="22" font-weight="600" class="ink">Kindred</text>
+      <text x="964" y="918" class="small muted">An identity for a small studio.</text>
+      <g class="tiny muted">
+        <rect x="964" y="938" width="62" height="24" rx="12" fill="none" stroke="#d8d2c5"/><text x="995" y="954" text-anchor="middle">Brand</text>
+        <rect x="1034" y="938" width="60" height="24" rx="12" fill="none" stroke="#d8d2c5"/><text x="1064" y="954" text-anchor="middle">Web</text>
+      </g>
+    </g>
+
+    <line x1="0" y1="1040" x2="1440" y2="1040" class="line"/>
+    <text x="120" y="1075" class="tiny muted">© 2026 Temuulen Bat</text>
+    <text x="1320" y="1075" text-anchor="end" class="tiny muted">Email     LinkedIn     GitHub</text>
+  </g>
+
+  <!-- ============================== 02 ABOUT ============================== -->
+  <text x="1640" y="142" font-size="14" font-weight="600" fill="#706b62" letter-spacing="1.5">02 / ABOUT</text>
+  <g transform="translate(1640 160)">
+    <rect width="1440" height="1100" rx="6" class="bg"/>
+    <text x="120" y="49" font-size="24" font-weight="700" letter-spacing="-0.5" class="ink">TB<tspan class="accent">.</tspan></text>
+    <g class="nav">
+      <text x="985" y="49" class="muted">Work</text>
+      <text x="1065" y="49" class="ink">About</text>
+      <text x="1155" y="49" class="muted">Writing</text>
+      <text x="1245" y="49" class="muted">Contact</text>
+      <text x="1320" y="49" class="accent">↗</text>
+    </g>
+    <line x1="0" y1="80" x2="1440" y2="80" class="line"/>
+
+    <text x="120" y="150" class="eyebrow muted">ABOUT</text>
+    <g class="h1 ink">
+      <text x="120" y="220">Designer at heart,</text>
+      <text x="120" y="280">developer by practice.</text>
+    </g>
+    <text x="120" y="326" class="body muted">Six years of turning fuzzy ideas into clear, working products.</text>
+
+    <g class="body ink">
+      <text x="120" y="392">I'm Temuulen, a product designer and frontend developer based in Ulaanbaatar.</text>
+      <text x="120" y="420">I care about clear structure, honest content and interfaces that feel effortless.</text>
+      <text x="120" y="448">My favourite work sits between design and engineering: prototypes that ship,</text>
+      <text x="120" y="476">design systems that hold up, and small details that make a product feel considered.</text>
+    </g>
+
+    <g>
+      <rect x="900" y="360" width="420" height="230" rx="16" class="card" stroke="#d8d2c5"/>
+      <rect x="926" y="386" width="92" height="92" rx="12" fill="#1c1c1c"/>
+      <text x="972" y="446" text-anchor="middle" font-size="32" font-weight="600" fill="#f4f1e8">TB</text>
+      <text x="1040" y="410" font-size="18" font-weight="600" class="ink">Temuulen Bat</text>
+      <text x="1040" y="436" class="small muted">Designer &amp; developer</text>
+      <line x1="926" y1="500" x2="1294" y2="500" class="line"/>
+      <text x="926" y="532" class="small muted">Based in</text>
+      <text x="1294" y="532" text-anchor="end" class="small ink">Ulaanbaatar, MN</text>
+      <text x="926" y="562" class="small muted">Focus</text>
+      <text x="1294" y="562" text-anchor="end" class="small ink">Product · Frontend</text>
+    </g>
+
+    <text x="120" y="650" class="eyebrow muted">WHAT I DO</text>
+    <g>
+      <rect x="120" y="676" width="380" height="176" rx="14" class="card" stroke="#d8d2c5"/>
+      <text x="144" y="718" class="h2 ink">Design</text>
+      <text x="144" y="752" class="small muted">Interface design</text>
+      <text x="144" y="778" class="small muted">Design systems</text>
+      <text x="144" y="804" class="small muted">Prototyping</text>
+    </g>
+    <g>
+      <rect x="530" y="676" width="380" height="176" rx="14" class="card" stroke="#d8d2c5"/>
+      <text x="554" y="718" class="h2 ink">Build</text>
+      <text x="554" y="752" class="small muted">Django &amp; Python</text>
+      <text x="554" y="778" class="small muted">HTML / CSS / JavaScript</text>
+      <text x="554" y="804" class="small muted">Responsive layouts</text>
+    </g>
+    <g>
+      <rect x="940" y="676" width="380" height="176" rx="14" class="card" stroke="#d8d2c5"/>
+      <text x="964" y="718" class="h2 ink">Tools</text>
+      <text x="964" y="752" class="small muted">Figma</text>
+      <text x="964" y="778" class="small muted">VS Code &amp; Git</text>
+      <text x="964" y="804" class="small muted">PostgreSQL</text>
+    </g>
+
+    <text x="120" y="900" class="eyebrow muted">EXPERIENCE</text>
+    <line x1="120" y1="922" x2="1320" y2="922" class="line"/>
+    <text x="120" y="955" class="small muted">2024 — NOW</text>
+    <text x="330" y="955" font-size="17" font-weight="600" class="ink">Product Designer · Freelance</text>
+    <text x="1320" y="955" text-anchor="end" class="small muted">Ulaanbaatar</text>
+    <line x1="120" y1="978" x2="1320" y2="978" class="line"/>
+    <text x="120" y="1011" class="small muted">2021 — 2024</text>
+    <text x="330" y="1011" font-size="17" font-weight="600" class="ink">Frontend Developer · Studio Nine</text>
+    <text x="1320" y="1011" text-anchor="end" class="small muted">Remote</text>
+
+    <line x1="0" y1="1040" x2="1440" y2="1040" class="line"/>
+    <text x="120" y="1075" class="tiny muted">© 2026 Temuulen Bat</text>
+    <text x="1320" y="1075" text-anchor="end" class="tiny muted">Email     LinkedIn     GitHub</text>
+  </g>
+
+  <!-- ============================== 03 PROJECTS ============================== -->
+  <text x="3180" y="142" font-size="14" font-weight="600" fill="#706b62" letter-spacing="1.5">03 / PROJECTS</text>
+  <g transform="translate(3180 160)">
+    <rect width="1440" height="1100" rx="6" class="bg"/>
+    <text x="120" y="49" font-size="24" font-weight="700" letter-spacing="-0.5" class="ink">TB<tspan class="accent">.</tspan></text>
+    <g class="nav">
+      <text x="985" y="49" class="ink">Work</text>
+      <text x="1065" y="49" class="muted">About</text>
+      <text x="1155" y="49" class="muted">Writing</text>
+      <text x="1245" y="49" class="muted">Contact</text>
+      <text x="1320" y="49" class="accent">↗</text>
+    </g>
+    <line x1="0" y1="80" x2="1440" y2="80" class="line"/>
+
+    <text x="120" y="150" class="eyebrow muted">WORK</text>
+    <text x="120" y="222" class="h1 ink">Projects</text>
+    <text x="120" y="270" class="body muted">A small selection of design and development work, 2023 — 2026.</text>
+
+    <g>
+      <rect x="120" y="320" width="610" height="316" rx="14" class="card" stroke="#d8d2c5"/>
+      <rect x="120" y="320" width="610" height="170" rx="14" fill="#b9c6ff"/>
+      <rect x="120" y="476" width="610" height="14" fill="#fffdf7"/>
+      <text x="146" y="358" class="tiny ink">01</text>
+      <text x="425" y="426" text-anchor="middle" font-size="44" font-weight="600" fill="#1c2f8a" letter-spacing="-1.5">Northline</text>
+      <text x="146" y="520" class="tiny muted">2026 · WEB APP · DJANGO</text>
+      <text x="146" y="556" font-size="26" font-weight="600" class="ink">Northline</text>
+      <text x="146" y="586" class="small muted">A calmer way for field teams to plan, log and share their work.</text>
+      <text x="690" y="586" text-anchor="end" class="small accent">View case →</text>
+    </g>
+    <g>
+      <rect x="750" y="320" width="610" height="316" rx="14" class="card" stroke="#d8d2c5"/>
+      <rect x="750" y="320" width="610" height="170" rx="14" fill="#d9ef9a"/>
+      <rect x="750" y="476" width="610" height="14" fill="#fffdf7"/>
+      <text x="776" y="358" class="tiny ink">02</text>
+      <text x="1055" y="426" text-anchor="middle" font-size="44" font-weight="600" fill="#354616" letter-spacing="-1.5">Fieldnote</text>
+      <text x="776" y="520" class="tiny muted">2025 · PRODUCT · FIGMA</text>
+      <text x="776" y="556" font-size="26" font-weight="600" class="ink">Fieldnote</text>
+      <text x="776" y="586" class="small muted">A note-taking tool designed to stay out of the way.</text>
+      <text x="1320" y="586" text-anchor="end" class="small accent">View case →</text>
+    </g>
+    <g>
+      <rect x="120" y="668" width="610" height="316" rx="14" class="card" stroke="#d8d2c5"/>
+      <rect x="120" y="668" width="610" height="170" rx="14" fill="#ffc5a8"/>
+      <rect x="120" y="824" width="610" height="14" fill="#fffdf7"/>
+      <text x="146" y="706" class="tiny ink">03</text>
+      <text x="425" y="774" text-anchor="middle" font-size="44" font-weight="600" fill="#7d321c" letter-spacing="-1.5">Kindred</text>
+      <text x="146" y="868" class="tiny muted">2025 · BRAND · WEB</text>
+      <text x="146" y="904" font-size="26" font-weight="600" class="ink">Kindred Studio</text>
+      <text x="146" y="934" class="small muted">A warm, confident identity for a two-person studio.</text>
+      <text x="690" y="934" text-anchor="end" class="small accent">View case →</text>
+    </g>
+    <g>
+      <rect x="750" y="668" width="610" height="316" rx="14" class="card" stroke="#d8d2c5"/>
+      <rect x="750" y="668" width="610" height="170" rx="14" fill="#d9c9f5"/>
+      <rect x="750" y="824" width="610" height="14" fill="#fffdf7"/>
+      <text x="776" y="706" class="tiny ink">04</text>
+      <text x="1055" y="774" text-anchor="middle" font-size="44" font-weight="600" fill="#4a2d78" letter-spacing="-1.5">Orbit</text>
+      <text x="776" y="868" class="tiny muted">2023 · WEB APP · PYTHON</text>
+      <text x="776" y="904" font-size="26" font-weight="600" class="ink">Orbit</text>
+      <text x="776" y="934" class="small muted">A tiny dashboard for keeping personal goals in view.</text>
+      <text x="1320" y="934" text-anchor="end" class="small accent">View case →</text>
+    </g>
+
+    <line x1="0" y1="1040" x2="1440" y2="1040" class="line"/>
+    <text x="120" y="1075" class="tiny muted">© 2026 Temuulen Bat</text>
+    <text x="1320" y="1075" text-anchor="end" class="tiny muted">Email     LinkedIn     GitHub</text>
+  </g>
+
+  <!-- ============================== 04 PROJECT DETAIL ============================== -->
+  <text x="100" y="1302" font-size="14" font-weight="600" fill="#706b62" letter-spacing="1.5">04 / PROJECT DETAIL</text>
+  <g transform="translate(100 1320)">
+    <rect width="1440" height="1100" rx="6" class="bg"/>
+    <text x="120" y="49" font-size="24" font-weight="700" letter-spacing="-0.5" class="ink">TB<tspan class="accent">.</tspan></text>
+    <g class="nav">
+      <text x="985" y="49" class="ink">Work</text>
+      <text x="1065" y="49" class="muted">About</text>
+      <text x="1155" y="49" class="muted">Writing</text>
+      <text x="1245" y="49" class="muted">Contact</text>
+      <text x="1320" y="49" class="accent">↗</text>
+    </g>
+    <line x1="0" y1="80" x2="1440" y2="80" class="line"/>
+
+    <text x="120" y="150" class="eyebrow muted">CASE STUDY · WEB APP</text>
+    <text x="120" y="222" class="h1 ink">Northline</text>
+    <text x="120" y="270" class="body muted">A calmer way for field teams to plan, log and share their work.</text>
+
+    <line x1="120" y1="308" x2="1320" y2="308" class="line"/>
+    <g>
+      <text x="120" y="340" class="tiny muted">YEAR</text><text x="120" y="366" class="small ink">2026</text>
+      <text x="430" y="340" class="tiny muted">ROLE</text><text x="430" y="366" class="small ink">Design &amp; frontend</text>
+      <text x="740" y="340" class="tiny muted">STACK</text><text x="740" y="366" class="small ink">Django · CSS · SQLite</text>
+      <text x="1050" y="340" class="tiny muted">STATUS</text><text x="1050" y="366" class="small ink">Live</text>
+    </g>
+    <line x1="120" y1="388" x2="1320" y2="388" class="line"/>
+
+    <g>
+      <rect x="120" y="414" width="1200" height="252" rx="16" fill="#b9c6ff"/>
+      <text x="720" y="570" text-anchor="middle" font-size="76" font-weight="600" fill="#1c2f8a" letter-spacing="-3">Northline</text>
+      <text x="146" y="448" class="tiny" fill="#1c2f8a">01 / OVERVIEW</text>
+    </g>
+
+    <g>
+      <text x="120" y="724" class="h2 ink">The problem</text>
+      <text x="120" y="758" class="body muted">Field teams were tracking jobs across paper notes,</text>
+      <text x="120" y="782" class="body muted">spreadsheets and group chats. Information was easy to</text>
+      <text x="120" y="806" class="body muted">lose and hard to hand over at the end of a shift.</text>
+    </g>
+    <g>
+      <text x="760" y="724" class="h2 ink">The approach</text>
+      <text x="760" y="758" class="body muted">I reduced the workflow to three actions: plan, log and</text>
+      <text x="760" y="782" class="body muted">share. A single-column mobile layout and a small set of</text>
+      <text x="760" y="806" class="body muted">statuses keep the interface readable outdoors.</text>
+    </g>
+
+    <line x1="120" y1="850" x2="1320" y2="850" class="line"/>
+    <text x="120" y="888" class="tiny muted">OUTCOME</text>
+    <text x="120" y="922" font-size="28" font-weight="500" class="ink">Fewer missed handovers, and a workflow the team could learn in a day.</text>
+
+    <text x="120" y="1018" class="small accent">← All projects</text>
+    <text x="1320" y="1018" text-anchor="end" class="small muted">Next: Fieldnote →</text>
+
+    <line x1="0" y1="1040" x2="1440" y2="1040" class="line"/>
+    <text x="120" y="1075" class="tiny muted">© 2026 Temuulen Bat</text>
+    <text x="1320" y="1075" text-anchor="end" class="tiny muted">Email     LinkedIn     GitHub</text>
+  </g>
+
+  <!-- ============================== 05 WRITING ============================== -->
+  <text x="1640" y="1302" font-size="14" font-weight="600" fill="#706b62" letter-spacing="1.5">05 / WRITING</text>
+  <g transform="translate(1640 1320)">
+    <rect width="1440" height="1100" rx="6" class="bg"/>
+    <text x="120" y="49" font-size="24" font-weight="700" letter-spacing="-0.5" class="ink">TB<tspan class="accent">.</tspan></text>
+    <g class="nav">
+      <text x="985" y="49" class="muted">Work</text>
+      <text x="1065" y="49" class="muted">About</text>
+      <text x="1155" y="49" class="ink">Writing</text>
+      <text x="1245" y="49" class="muted">Contact</text>
+      <text x="1320" y="49" class="accent">↗</text>
+    </g>
+    <line x1="0" y1="80" x2="1440" y2="80" class="line"/>
+
+    <text x="120" y="150" class="eyebrow muted">WRITING</text>
+    <text x="120" y="222" class="h1 ink">Notes on design &amp; code.</text>
+    <text x="120" y="270" class="body muted">Short, practical notes from things I build and learn.</text>
+
+    <g>
+      <line x1="120" y1="320" x2="1320" y2="320" class="line"/>
+      <text x="120" y="368" class="tiny muted">OCT 2026</text>
+      <text x="320" y="368" font-size="26" font-weight="600" class="ink">Start with one honest page</text>
+      <text x="320" y="400" class="small muted">Why a portfolio does not need five hundred components.</text>
+      <text x="1320" y="368" text-anchor="end" class="tiny muted">PROCESS</text>
+      <line x1="120" y1="430" x2="1320" y2="430" class="line"/>
+      <text x="120" y="478" class="tiny muted">AUG 2026</text>
+      <text x="320" y="478" font-size="26" font-weight="600" class="ink">Flexbox is enough</text>
+      <text x="320" y="510" class="small muted">A few layout patterns that solve most everyday pages.</text>
+      <text x="1320" y="478" text-anchor="end" class="tiny muted">CSS</text>
+      <line x1="120" y1="540" x2="1320" y2="540" class="line"/>
+      <text x="120" y="588" class="tiny muted">JUN 2026</text>
+      <text x="320" y="588" font-size="26" font-weight="600" class="ink">Designing with Django templates</text>
+      <text x="320" y="620" class="small muted">Keeping markup readable with inheritance and includes.</text>
+      <text x="1320" y="588" text-anchor="end" class="tiny muted">DJANGO</text>
+      <line x1="120" y1="650" x2="1320" y2="650" class="line"/>
+      <text x="120" y="698" class="tiny muted">MAR 2026</text>
+      <text x="320" y="698" font-size="26" font-weight="600" class="ink">A grid is a decision</text>
+      <text x="320" y="730" class="small muted">Choosing a two-column layout on purpose, not by habit.</text>
+      <text x="1320" y="698" text-anchor="end" class="tiny muted">LAYOUT</text>
+      <line x1="120" y1="760" x2="1320" y2="760" class="line"/>
+      <text x="120" y="798" class="tiny muted">JAN 2026</text>
+      <text x="320" y="798" font-size="26" font-weight="600" class="ink">Small type, big care</text>
+      <text x="320" y="830" class="small muted">Notes on picking sizes, spacing and line length for reading.</text>
+      <text x="1320" y="798" text-anchor="end" class="tiny muted">TYPOGRAPHY</text>
+      <line x1="120" y1="900" x2="1320" y2="900" class="line"/>
+    </g>
+
+    <line x1="0" y1="1040" x2="1440" y2="1040" class="line"/>
+    <text x="120" y="1075" class="tiny muted">© 2026 Temuulen Bat</text>
+    <text x="1320" y="1075" text-anchor="end" class="tiny muted">Email     LinkedIn     GitHub</text>
+  </g>
+
+  <!-- ============================== 06 CONTACT ============================== -->
+  <text x="3180" y="1302" font-size="14" font-weight="600" fill="#706b62" letter-spacing="1.5">06 / CONTACT</text>
+  <g transform="translate(3180 1320)">
+    <rect width="1440" height="1100" rx="6" class="bg"/>
+    <text x="120" y="49" font-size="24" font-weight="700" letter-spacing="-0.5" class="ink">TB<tspan class="accent">.</tspan></text>
+    <g class="nav">
+      <text x="985" y="49" class="muted">Work</text>
+      <text x="1065" y="49" class="muted">About</text>
+      <text x="1155" y="49" class="muted">Writing</text>
+      <text x="1245" y="49" class="ink">Contact</text>
+      <text x="1320" y="49" class="accent">↗</text>
+    </g>
+    <line x1="0" y1="80" x2="1440" y2="80" class="line"/>
+
+    <text x="120" y="150" class="eyebrow muted">CONTACT</text>
+    <g class="h1 ink">
+      <text x="120" y="222">Let's make something</text>
+      <text x="120" y="282">useful.</text>
+    </g>
+    <text x="120" y="330" class="body muted">Have a project, a role or a small idea? I'd like to hear about it.</text>
+
+    <text x="120" y="440" class="tiny muted">EMAIL</text>
+    <text x="120" y="478" font-size="30" font-weight="500" class="ink">hello@temuulen.dev</text>
+    <text x="120" y="540" class="tiny muted">LOCATION</text>
+    <text x="120" y="572" class="small ink">Ulaanbaatar, Mongolia (UTC+8)</text>
+    <text x="120" y="640" class="tiny muted">ELSEWHERE</text>
+    <g class="small ink">
+      <text x="120" y="674">LinkedIn ↗</text>
+      <text x="240" y="674">GitHub ↗</text>
+      <text x="350" y="674">Instagram ↗</text>
+    </g>
+    <text x="120" y="770" class="small muted">Usually replies within two working days.</text>
+
+    <g>
+      <rect x="760" y="370" width="560" height="570" rx="18" class="card" stroke="#d8d2c5"/>
+      <text x="792" y="418" class="small ink">Name</text>
+      <rect x="792" y="434" width="496" height="52" rx="8" fill="#f4f1e8"/>
+      <text x="812" y="466" class="small muted">Your name</text>
+      <text x="792" y="520" class="small ink">Email</text>
+      <rect x="792" y="536" width="496" height="52" rx="8" fill="#f4f1e8"/>
+      <text x="812" y="568" class="small muted">you@example.com</text>
+      <text x="792" y="622" class="small ink">Message</text>
+      <rect x="792" y="638" width="496" height="148" rx="8" fill="#f4f1e8"/>
+      <text x="812" y="670" class="small muted">Tell me a little about the project.</text>
+      <rect x="792" y="812" width="180" height="52" rx="26" fill="#141414"/>
+      <text x="882" y="844" text-anchor="middle" class="btn white">Send message</text>
+      <text x="1290" y="844" text-anchor="end" class="tiny muted">No spam. Ever.</text>
+    </g>
+
+    <line x1="0" y1="1040" x2="1440" y2="1040" class="line"/>
+    <text x="120" y="1075" class="tiny muted">© 2026 Temuulen Bat</text>
+    <text x="1320" y="1075" text-anchor="end" class="tiny muted">Email     LinkedIn     GitHub</text>
+  </g>
+
+  <text x="100" y="2468" font-size="14" fill="#706b62">Import this SVG into Figma (Place image) — each page stays as an editable vector group. Desktop frames: 1440 × 1100. Responsive behaviour is implemented in CSS at 900 px and 640 px.</text>
+</svg>

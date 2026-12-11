@@ -1,0 +1,31 @@
+{% extends "base.html" %}
+
+{% block title %}Writing — Temuulen Bat{% endblock %}
+
+{% block content %}
+<section class="container page-head">
+  <p class="eyebrow">Writing</p>
+  <div class="page-head-row">
+    <h1>Notes on design &amp; code.</h1>
+    <a class="btn btn-line" href="{% url 'core:post_create' %}">Write a post <span aria-hidden="true">↗</span></a>
+  </div>
+  <p class="lead">Short, practical notes from things I build and learn.</p>
+</section>
+
+<section class="container section">
+  <div class="post-list">
+    {% for post in posts %}
+      <a class="post-row" href="{% url 'core:post_detail' post.slug %}">
+        <span class="post-date">{{ post.published_at|date:"M Y" }}</span>
+        <div>
+          <h2>{{ post.title }}</h2>
+          <p>{{ post.excerpt|default:post.body|truncatewords:20 }}</p>
+        </div>
+        <span class="post-tag">{{ post.tag }}</span>
+      </a>
+    {% empty %}
+      <p class="empty-state">No posts yet.</p>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}

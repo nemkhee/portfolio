@@ -1,0 +1,159 @@
+[
+  {
+    "model": "core.category",
+    "pk": 1,
+    "fields": { "name": "Web app", "slug": "web-app" }
+  },
+  {
+    "model": "core.category",
+    "pk": 2,
+    "fields": { "name": "Product", "slug": "product" }
+  },
+  {
+    "model": "core.category",
+    "pk": 3,
+    "fields": { "name": "Brand", "slug": "brand" }
+  },
+  {
+    "model": "core.project",
+    "pk": 1,
+    "fields": {
+      "category": 1,
+      "title": "Northline",
+      "slug": "northline",
+      "year": 2026,
+      "role": "Design & frontend",
+      "summary": "A calmer way for field teams to plan, log and share their work.",
+      "problem": "Field teams tracked jobs across paper notes, spreadsheets and group chats. Information was easy to lose and hard to hand over at the end of a shift.",
+      "approach": "I reduced the workflow to three actions: plan, log and share. A single-column mobile layout and a small set of statuses keep the interface readable outdoors.",
+      "outcome": "Fewer missed handovers, and a workflow the team could learn in a day.",
+      "stack": "Django, CSS, SQLite",
+      "theme": "blue",
+      "cover": ""
+    }
+  },
+  {
+    "model": "core.project",
+    "pk": 2,
+    "fields": {
+      "category": 2,
+      "title": "Fieldnote",
+      "slug": "fieldnote",
+      "year": 2025,
+      "role": "Product design",
+      "summary": "A note-taking tool designed to stay out of the way.",
+      "problem": "Most note apps ask for a folder, a tag and a title before the thought is even written down.",
+      "approach": "One screen, one cursor and a quiet list. Notes save automatically and can be searched by a single phrase.",
+      "outcome": "A small tool people actually keep open during the day.",
+      "stack": "Figma, HTML, CSS",
+      "theme": "lime",
+      "cover": ""
+    }
+  },
+  {
+    "model": "core.project",
+    "pk": 3,
+    "fields": {
+      "category": 3,
+      "title": "Kindred Studio",
+      "slug": "kindred-studio",
+      "year": 2025,
+      "role": "Brand & web",
+      "summary": "A warm, confident identity for a two-person studio.",
+      "problem": "The studio had strong work but a quiet, inconsistent presence online.",
+      "approach": "A simple wordmark, a warm palette and one flexible page template that puts the projects first.",
+      "outcome": "A clearer story and a site the studio can update without a developer.",
+      "stack": "Brand, Web, Figma",
+      "theme": "peach",
+      "cover": ""
+    }
+  },
+  {
+    "model": "core.project",
+    "pk": 4,
+    "fields": {
+      "category": 1,
+      "title": "Orbit",
+      "slug": "orbit",
+      "year": 2023,
+      "role": "Design & build",
+      "summary": "A tiny dashboard for keeping personal goals in view.",
+      "problem": "Goal trackers tend to grow into project managers, which makes them easy to abandon.",
+      "approach": "Max three active goals, one weekly check-in and no notifications. Everything lives on one screen.",
+      "outcome": "A personal tool that takes under a minute a week to maintain.",
+      "stack": "Python, Django, JavaScript",
+      "theme": "lilac",
+      "cover": ""
+    }
+  },
+  {
+    "model": "core.post",
+    "pk": 1,
+    "fields": {
+      "project": null,
+      "title": "Start with one honest page",
+      "slug": "start-with-one-honest-page",
+      "excerpt": "Why a portfolio does not need five hundred components.",
+      "body": "A portfolio has one job: help someone understand what you do and how you think.\n\nStart with one page that states that clearly. Add another only when it answers a real question. Everything else is decoration, and decoration is easy to add later.\n\nThe work should be the loudest thing on the page. Keep the interface quiet around it.",
+      "tag": "Process",
+      "cover": "",
+      "published_at": "2026-10-12T09:00:00Z"
+    }
+  },
+  {
+    "model": "core.post",
+    "pk": 2,
+    "fields": {
+      "project": null,
+      "title": "Flexbox is enough",
+      "slug": "flexbox-is-enough",
+      "excerpt": "A few layout patterns that solve most everyday pages.",
+      "body": "Before reaching for a grid, check whether flexbox already solves the problem.\n\nA navigation bar, a row of buttons, a footer and a media object are all one-dimensional layouts. Flexbox handles them with less code and better fallback behaviour.\n\nUse grid when you actually need rows and columns to relate to each other. Use flexbox for everything that flows in one direction.",
+      "tag": "CSS",
+      "cover": "",
+      "published_at": "2026-08-18T09:00:00Z"
+    }
+  },
+  {
+    "model": "core.post",
+    "pk": 3,
+    "fields": {
+      "project": 1,
+      "title": "Designing with Django templates",
+      "slug": "designing-with-django-templates",
+      "excerpt": "Keeping markup readable with inheritance and includes.",
+      "body": "Django templates are a design tool when they are kept small.\n\nA base template owns the document shell, navigation and footer. Page templates only describe their content. Repeated pieces, like a project card, become an include with one clear responsibility.\n\nIf a template starts to branch too much, move the decision into the view. Templates should render, not think.",
+      "tag": "Django",
+      "cover": "",
+      "published_at": "2026-06-07T09:00:00Z"
+    }
+  },
+  {
+    "model": "core.post",
+    "pk": 4,
+    "fields": {
+      "project": 3,
+      "title": "A grid is a decision",
+      "slug": "a-grid-is-a-decision",
+      "excerpt": "Choosing a two-column layout on purpose, not by habit.",
+      "body": "A two-column layout is not automatically better than a single column.\n\nAsk what the second column is for. If it holds a portrait, a fact card or a related link, the layout has a job. If it holds empty space, remove it.\n\nOn small screens, the answer is usually one column. Design that state first and let the wider version grow from it.",
+      "tag": "Layout",
+      "cover": "",
+      "published_at": "2026-03-22T09:00:00Z"
+    }
+  },
+  {
+    "model": "core.post",
+    "pk": 5,
+    "fields": {
+      "project": null,
+      "title": "Small type, big care",
+      "slug": "small-type-big-care",
+      "excerpt": "Notes on picking sizes, spacing and line length for reading.",
+      "body": "Small type is not the same as quiet type.\n\nBody text needs enough size and line height to be read without effort. A measure of 60 to 70 characters keeps the eye moving. Labels can be smaller, but they need more spacing and stronger contrast.\n\nTest the page at 100 percent zoom on a laptop before calling the type finished.",
+      "tag": "Typography",
+      "cover": "",
+      "published_at": "2026-01-15T09:00:00Z"
+    }
+  }
+]

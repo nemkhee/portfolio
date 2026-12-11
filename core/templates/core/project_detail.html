@@ -1,0 +1,69 @@
+{% extends "base.html" %}
+
+{% block title %}{{ project.title }} — Temuulen Bat{% endblock %}
+{% block description %}{{ project.summary }}{% endblock %}
+
+{% block content %}
+<section class="container page-head">
+  <p class="eyebrow">Case study · {{ project.category.name }}</p>
+  <h1>{{ project.title }}</h1>
+  <p class="lead">{{ project.summary }}</p>
+</section>
+
+<section class="container">
+  <dl class="case-meta">
+    <div><dt>Year</dt><dd>{{ project.year }}</dd></div>
+    <div><dt>Role</dt><dd>{{ project.role|default:"Design & development" }}</dd></div>
+    <div><dt>Stack</dt><dd>{{ project.stack_list|join:" · " }}</dd></div>
+    <div><dt>Theme</dt><dd>{{ project.get_theme_display }}</dd></div>
+  </dl>
+
+  <div class="case-cover theme-{{ project.theme }}">
+    {% if project.cover %}
+      <img src="{{ project.cover.url }}" alt="{{ project.title }}">
+    {% else %}
+      <span>{{ project.title }}</span>
+    {% endif %}
+  </div>
+
+  <div class="case-body">
+    <div>
+      <h2>The problem</h2>
+      <p>{{ project.problem }}</p>
+    </div>
+    <div>
+      <h2>The approach</h2>
+      <p>{{ project.approach }}</p>
+    </div>
+  </div>
+
+  <div class="outcome">
+    <h2>Outcome</h2>
+    <p>{{ project.outcome }}</p>
+  </div>
+
+  {% if related %}
+    <section class="related">
+      <div class="section-head">
+        <h2>Related work <span class="ai-badge">AI</span></h2>
+        <p class="small muted">Matched by content similarity</p>
+      </div>
+      <div class="related-grid">
+        {% for item, score in related %}
+          <a class="related-card" href="{% url 'core:project_detail' item.slug %}">
+            <span class="ai-score">AI recommended · {{ score }}%</span>
+            <h3>{{ item.title }}</h3>
+            <p>{{ item.summary|truncatewords:12 }}</p>
+            <span class="small muted">{{ item.category.name }} · {{ item.year }}</span>
+          </a>
+        {% endfor %}
+      </div>
+    </section>
+  {% endif %}
+
+  <nav class="case-nav" aria-label="Project navigation">
+    <a href="{% url 'core:projects' %}">← All projects</a>
+    <a href="{% url 'core:contact' %}">Start a project →</a>
+  </nav>
+</section>
+{% endblock %}

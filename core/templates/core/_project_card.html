@@ -1,0 +1,18 @@
+<article class="card">
+  <a class="card-media theme-{{ project.theme }}" href="{% url 'core:project_detail' project.slug %}">
+    {% if project.cover %}
+      <img class="card-cover" src="{{ project.cover.url }}" alt="{{ project.title }}">
+    {% else %}
+      <span class="card-index">{{ forloop.counter|stringformat:"02d" }}</span>
+      <span class="card-word">{{ project.title }}</span>
+    {% endif %}
+  </a>
+  <div class="card-body">
+    <p class="card-meta">{{ project.year }} · {{ project.category.name }}</p>
+    <h3><a href="{% url 'core:project_detail' project.slug %}">{{ project.title }}</a></h3>
+    <p class="summary">{{ project.summary }}</p>
+    <ul class="tags">
+      {% for item in project.stack_list %}<li>{{ item }}</li>{% endfor %}
+    </ul>
+  </div>
+</article>

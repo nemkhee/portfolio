@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+
+{% block title %}Temuulen Bat — Designer & developer{% endblock %}
+
+{% block content %}
+<section class="hero container">
+  <div class="hero-copy">
+    <p class="eyebrow">Product designer &amp; frontend developer</p>
+    <h1>I design quiet,<br>useful interfaces.</h1>
+    <p class="lead">I'm Temuulen, a designer and frontend developer in Ulaanbaatar. I build simple, accessible products from first sketch to shipped code.</p>
+    <div class="actions">
+      <a class="btn btn-ink" href="{% url 'core:projects' %}">View projects <span aria-hidden="true">↗</span></a>
+      <a class="btn btn-line" href="{% url 'core:about' %}">About me</a>
+    </div>
+  </div>
+
+  <aside class="hero-card">
+    <div class="portrait" aria-hidden="true">TB</div>
+    <p class="status"><span class="dot"></span> Available for projects</p>
+    <p class="small muted">Design · Frontend · 6 years</p>
+    <p class="small muted">Ulaanbaatar, Mongolia</p>
+  </aside>
+</section>
+
+<section class="container section">
+  <div class="section-head">
+    <h2>Selected work</h2>
+    <a href="{% url 'core:projects' %}">All projects <span aria-hidden="true">→</span></a>
+  </div>
+  <div class="project-grid">
+    {% for project in projects %}
+      {% include "core/_project_card.html" %}
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}
